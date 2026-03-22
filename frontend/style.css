@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0053be, #000770);
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#dijkstra {
+    min-height: 550px;
+    width: 80%; 
+    max-width: 950px;
+    display: flex;
+    flex-direction: row; 
+    background: #ffffff;
+    box-shadow: 0px 25px 50px rgba(0, 0, 0, 0.4);
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+#cy {
+    flex: 1;
+    background-color: #f8f9fa;
+    border-right: 1px solid #ebebeb;
+}
+
+#calc-route {
+    width: 350px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #fff;
+    animation-name: surgirESubir;
+    animation-duration: 1s; 
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; 
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#meu-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.inp {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.inp label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #666;
+    
+}
+
+#meu-form input {
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+#meu-form input:focus {
+    border-color: #0053be;
+    box-shadow: 0 0 0 4px rgba(0, 83, 190, 0.1);
+}
+
+#meu-form button {
+    border: none;
+    background: #0053be;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    margin-top: 10px;
+}
+
+#meu-form button:hover {
+    background: #003d8c;
+    transform: translateY(-2px);
+}
+
+#meu-form button:active {
+    transform: translateY(0);
+}
+
+#resultado {
+    margin-top: 1rem;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #dbecff;
+    color: #0053be;
+    font-size: 0.9rem;
+    display: none; 
+}
+
+@keyframes surgirESubir {
+    from {
+        opacity: 0; 
+        transform: translateY(50px); 
+    }
+    to {
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@media (max-width: 1024px) {
+    body {
+        padding: 20px;
+        align-items: center; 
+        height: auto;
+        min-height: 100vh;
+    }
+
+    #dijkstra {
+        flex-direction: column; 
+        width: 95%;
+        max-width: 500px; 
+    }
+
+    #cy {
+        display: block; 
+        width: 100%;
+        height: 300px;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+
+    #calc-route {
+        width: 100%;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    #cy {
+        display: none;
+    }
+    
+    #calc-route {
+        margin: auto;
+    }
+}
+  

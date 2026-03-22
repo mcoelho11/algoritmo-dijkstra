@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular menor rota</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.21.1/cytoscape.min.js"></script>
+</head>
+
+<body>
+    <section id="dijkstra">
+        <div id="cy""></div>
+
+        <div id="calc-route">
+            <h1>Calcular Rota</h1>
+            
+            <form id="meu-form">
+                <div class="inp">
+                    <label for="pontoA">Ponto de Origem:</label>
+                    <input type="text" id="pontoA" placeholder="Ex: A" required uppercase>
+                </div>
+
+                <div class="inp">
+                    <label for="pontoB">Ponto de Destino:</label>
+                    <input type="text" id="pontoB" placeholder="Ex: C" required uppercase>
+                </div>
+
+                <button type="submit">Calcular Menor Caminho</button>
+
+                <div id="resultado"></div>
+            </form>
+        </div>
+    </section>  
+
+    <script src="script.js"></script>
+</body>
+
+</html>
